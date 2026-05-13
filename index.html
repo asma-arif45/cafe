@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Brew Haven – Fresh Coffee, Cozy Moments</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+ 
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">
+    <span class="logo-icon">☕</span>
+    <span class="brand-name">Brew Haven</span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="nav-link">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#menu" class="nav-link">Menu</a></li>
+    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <a href="#order" class="btn-order">Order Now</a>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
+</nav>
+ 
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">Fresh Coffee,<br>Cozy Moments</h1>
+    <p class="hero-sub">Handcrafted coffee made with love,<br>perfect for your every moment.</p>
+    <a href="#menu" class="btn-primary">View Menu</a>
+  </div>
+  <div class="hero-dots">
+    <span class="dot active" data-slide="0"></span>
+    <span class="dot" data-slide="1"></span>
+    <span class="dot" data-slide="2"></span>
+  </div>
+</section>
+ 
+<!-- FEATURED MENU -->
+<section class="section featured" id="featured">
+  <div class="section-header">
+    <span class="leaf">🍃</span>
+    <h2>Featured Menu</h2>
+    <span class="leaf">🍃</span>
+  </div>
+  <p class="section-sub">Handpicked favorites for you</p>
+  <div class="featured-grid">
+    <div class="featured-card">
+      <div class="card-img" style="background:url('Cappuccino_at_Sightglass_Coffee\ \(1\).jpg') center/cover"></div>
+      <h4>Cappuccino</h4>
+      <p>$4.50</p>
+    </div>
+    <div class="featured-card">
+      <div class="card-img" style="background:url('SALTED-CARAMEL-PECAN-ICE-LATTE.png') center/cover"></div>
+      <h4>Caramel-Pea-Latte</h4>
+      <p>$5.20</p>
+    </div>
+    <div class="featured-card">
+      <div class="card-img" style="background:url('easy-chocolate-cake-2-500x500.jpg') center/cover"></div>
+      <h4>Chocolate Cake</h4>
+      <p>$4.80</p>
+    </div>
+    <div class="featured-card">
+      <div class="card-img" style="background:url('Freshly-baked-vegan-blueberry-muffins.webp') center/cover"></div>
+      <h4>Blueberry Muffin</h4>
+      <p>$3.20</p>
+    </div>
+  </div>
+</section>
+ 
+<!-- ABOUT SECTION -->
+<section class="section about-section" id="about">
+  <div class="about-img">
+    <img src="cafe.png" alt="Cafe interior"/>
+  </div>
+  <div class="about-text">
+    <span class="leaf">🍃</span>
+    <h2>About Our Cafe</h2>
+    <p>Brew Haven is more than just a coffee shop. It's a warm, welcoming space where good coffee and good conversations come together.</p>
+    <a href="#story" class="btn-secondary">Read Our Story</a>
+  </div>
+</section>
+ 
+<!-- TESTIMONIALS -->
+<section class="section testimonials" id="testimonials">
+  <div class="section-header">
+    <span class="leaf">🍃</span>
+    <h2>What Our Customers Say</h2>
+    <span class="leaf">🍃</span>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <span class="quote-icon">❝</span>
+      <p>"The best coffee in town! Cozy vibe, amazing coffee and super friendly staff."</p>
+      <div class="stars">★★★★★</div>
+      <span class="testi-name">– Ayesha</span>
+    </div>
+    <div class="testi-card">
+      <span class="quote-icon">❝</span>
+      <p>"Brew Haven is my favorite place to work and relax."</p>
+      <div class="stars">★★★★★</div>
+      <span class="testi-name">– Ahmed</span>
+    </div>
+    <div class="testi-card">
+      <span class="quote-icon">❝</span>
+      <p>"Every cup feels like a hug. Absolutely love it!"</p>
+      <div class="stars">★★★★★</div>
+      <span class="testi-name">– Sara</span>
+    </div>
+  </div>
+</section>
+ 
+<!-- VISIT US -->
+<section class="visit-banner">
+  <div class="visit-overlay"></div>
+  <div class="visit-content">
+    <h2>Visit Us Today</h2>
+    <p>Great coffee, cozy vibes and memories in the making.</p>
+    <a href="#contact" class="btn-primary">Find Our Location 📍</a>
+  </div>
+</section>
+ 
+<!-- MENU PAGE -->
+<section class="section menu-section" id="menu">
+  <div class="section-header">
+    <span class="leaf">🍃</span>
+    <h2>Our Menu</h2>
+    <span class="leaf">🍃</span>
+  </div>
+  <p class="section-sub">Tasty treats made for you</p>
+  <div class="menu-filters">
+    <button class="filter-btn active" data-cat="all">All</button>
+    <button class="filter-btn" data-cat="coffee">Coffee</button>
+    <button class="filter-btn" data-cat="desserts">Desserts</button>
+    <button class="filter-btn" data-cat="snacks">Snacks</button>
+  </div>
+  <div class="menu-grid" id="menuGrid">
+    <div class="menu-card" data-cat="coffee">
+      <div class="menu-img" style="background:url('espresso_81615615-a4b3-44e4-8ec0-ee92f1723e12.avif') center/cover"></div>
+      <h4>Espresso</h4><p>$3.00</p>
+    </div>
+    <div class="menu-card" data-cat="coffee">
+      <div class="menu-img" style="background:url('Americano_Final.webp') center/cover"></div>
+      <h4>Americano</h4><p>$3.20</p>
+    </div>
+    <div class="menu-card" data-cat="coffee">
+      <div class="menu-img" style="background:url('mocha.jpg') center/cover"></div>
+      <h4>Mocha</h4><p>$4.60</p>
+    </div>
+    <div class="menu-card" data-cat="coffee">
+      <div class="menu-img" style="background:url('cappuccino.avif') center/cover"></div>
+      <h4>Cappuccino</h4><p>$4.50</p>
+    </div>
+    <div class="menu-card" data-cat="desserts">
+      <div class="menu-img" style="background:url('AR-155222-philadelphia-classic-cheesecake-4x3-hero-5e8c2187a57a4016b5934058ad7d9b5e.jpg') center/cover"></div>
+      <h4>Cheesecake</h4><p>$4.80</p>
+    </div>
+    <div class="menu-card" data-cat="desserts">
+      <div class="menu-img" style="background:url('chocolate\ cake.jpg') center/cover"></div>
+      <h4>Chocolate Cake</h4><p>$4.80</p>
+    </div>
+    <div class="menu-card" data-cat="snacks">
+      <div class="menu-img" style="background:url('croissant.jpg') center/cover"></div>
+      <h4>Croissant</h4><p>$3.50</p>
+    </div>
+    <div class="menu-card" data-cat="desserts">
+      <div class="menu-img" style="background:url('chocolate-brownies-recipe.webp') center/cover"></div>
+      <h4>Brownie</h4><p>$3.20</p>
+    </div>
+  </div>
+</section>
+ 
+<!-- OUR STORY -->
+<section class="section story-section" id="story">
+  <div class="story-text">
+    <div class="section-header">
+      <span class="leaf">🍃</span>
+      <h2>Our Story</h2>
+      <span class="leaf">🍃</span>
+    </div>
+    <p>Brew Haven was born from a simple dream – to create a cozy space where people can slow down, enjoy great coffee and make beautiful memories.</p>
+    <a href="#about" class="btn-secondary">Learn More</a>
+    <div class="section-header" style="margin-top:2.5rem;">
+      <span class="leaf">🍃</span>
+      <h2>Why Choose Us</h2>
+      <span class="leaf">🍃</span>
+    </div>
+    <div class="why-grid">
+      <div class="why-item"><div class="why-icon">🌿</div><h4>Premium Quality</h4><p>We use the finest beans and ingredients.</p></div>
+      <div class="why-item"><div class="why-icon">🛋️</div><h4>Cozy Ambience</h4><p>A warm and inviting space for everyone.</p></div>
+      <div class="why-item"><div class="why-icon">💛</div><h4>Friendly Staff</h4><p>Always here to make you smile.</p></div>
+      <div class="why-item"><div class="why-icon">☕</div><h4>Made with Love</h4><p>Every cup is crafted with passion.</p></div>
+    </div>
+  </div>
+  <div class="story-imgs">
+    <img src="cafe.png" alt="cafe"/>
+    <img src="coffe.webp" alt="coffee"/>
+    <img src="cafe interior.jpeg" alt="cafe interior"/>
+  </div>
+</section>
+ 
+<!-- GALLERY -->
+<section class="section gallery-section" id="gallery">
+  <div class="section-header">
+    <span class="leaf">🍃</span>
+    <h2>Our Gallery</h2>
+    <span class="leaf">🍃</span>
+  </div>
+  <p class="section-sub">A glimpse of our cozy cafe</p>
+  <div class="gallery-filters">
+    <button class="filter-btn active" data-gcat="all">All</button>
+    <button class="filter-btn" data-gcat="cafe">Cafe</button>
+    <button class="filter-btn" data-gcat="coffee">Coffee</button>
+    <button class="filter-btn" data-gcat="foods">Foods</button>
+    <button class="filter-btn" data-gcat="events">Events</button>
+  </div>
+  <div class="gallery-grid" id="galleryGrid">
+    <div class="gallery-item" data-gcat="cafe"><img src="https://images.woodenstreet.de/image/data/blog-images/cafe-interior-design/cafe-design.jpg" alt="cafe"/></div>
+    <div class="gallery-item" data-gcat="coffee"><img src="Cup-Of-Creamy-Coffee.png" alt="coffee"/></div>
+    <div class="gallery-item" data-gcat="coffee"><img src="latte.webp" alt="latte"/></div>
+    <div class="gallery-item" data-gcat="events"><img src="images.jpg" alt="event"/></div>
+    <div class="gallery-item" data-gcat="foods"><img src="food.webp" alt="food"/></div>
+    <div class="gallery-item" data-gcat="coffee"><img src="mocha coffe.jpg" alt="mocha"/></div>
+    <div class="gallery-item" data-gcat="foods"><img src="easy-chocolate-cake-2-500x500.jpg" alt="cake"/></div>
+    <div class="gallery-item" data-gcat="cafe"><img src="cafe food.jpg" alt="cafe vibes"/></div>
+  </div>
+</section>
+ 
+<!-- ORDER SECTION -->
+<section class="section order-section" id="order">
+  <div class="section-header">
+    <span class="leaf">🍃</span>
+    <h2>Order Now</h2>
+    <span class="leaf">🍃</span>
+  </div>
+  <p class="section-sub">Place your order below!</p>
+  <div class="order-form-wrap">
+    <div class="order-form">
+      <input type="text" id="orderName" placeholder="Your Name" />
+      <select id="orderItem">
+        <option value="">Select Item</option>
+        <option>Espresso – $3.00</option>
+        <option>Americano – $3.20</option>
+        <option>Mocha – $4.60</option>
+        <option>Cappuccino – $4.50</option>
+        <option>Caramel Latte – $5.20</option>
+        <option>Cheesecake – $4.80</option>
+        <option>Chocolate Cake – $4.80</option>
+        <option>Croissant – $3.50</option>
+        <option>Brownie – $3.20</option>
+        <option>Blueberry Muffin – $3.20</option>
+      </select>
+      <input type="number" id="orderQty" placeholder="Quantity" min="1" value="1"/>
+      <button class="btn-primary" id="placeOrderBtn">Place Order</button>
+      <div id="orderMsg" class="order-msg"></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="contact-left">
+    <div class="section-header">
+      <span class="leaf">🍃</span>
+      <h2>Contact Us</h2>
+      <span class="leaf">🍃</span>
+    </div>
+    <p class="section-sub">We'd love to hear from you!</p>
+    <div class="contact-form">
+      <input type="text" id="cName" placeholder="Your Name"/>
+      <input type="email" id="cEmail" placeholder="Your Email"/>
+      <input type="text" id="cSubject" placeholder="Subject"/>
+      <textarea id="cMessage" placeholder="Your Message" rows="4"></textarea>
+      <button class="btn-primary" id="sendMsgBtn">Send Message ✈</button>
+      <div id="contactMsg" class="order-msg"></div>
+    </div>
+  </div>
+  <div class="contact-right">
+    <div class="contact-info-item"><span>📍</span><div><strong>Visit Us</strong><br>123 Coffee Street, Brewton, CA 90210</div></div>
+    <div class="contact-info-item"><span>📞</span><div><strong>Call Us</strong><br>+1 234 567 890</div></div>
+    <div class="contact-info-item"><span>✉️</span><div><strong>Email Us</strong><br>hello@brewhaven.com</div></div>
+    <div class="contact-info-item"><span>🕐</span><div><strong>Open Hours</strong><br>Mon – Fri: 8:00 AM – 10:00 PM<br>Sat – Sun: 9:00 AM – 11:00 PM</div></div>
+    <div class="map-placeholder">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.7!2d-118.2437!3d34.0522!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzTCsDAzJzA4LjAiTiAxMTjCsDE0JzM3LjMiVw!5e0!3m2!1sen!2sus!4v1620000000000"
+        width="100%" height="200" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-col">
+      <div class="nav-brand"><span class="logo-icon">☕</span><span class="brand-name">Brew Haven</span></div>
+      <p>Brewing happiness, one cup at a time.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">📸</a>
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="Pinterest">📌</a>
+        <a href="#" aria-label="TikTok">🎵</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Information</h4>
+      <ul>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#privacy">Privacy Policy</a></li>
+        <li><a href="#terms">Terms & Conditions</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <p>📍 123 Coffee Street, Brewton, CA 90210</p>
+      <p>📞 +1234 567 890</p>
+      <p>✉️ hello@brewhaven.com</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Brew Haven. All Rights Reserved.</p>
+  </div>
+</footer>
+ 
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/11234567890" class="whatsapp-btn" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" fill="white"><path d="M16 0C7.163 0 0 7.163 0 16c0 2.822.736 5.476 2.027 7.785L0 32l8.469-2.001A15.94 15.94 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.27 13.27 0 01-6.773-1.853l-.485-.288-5.027 1.188 1.213-4.893-.317-.503A13.267 13.267 0 012.667 16C2.667 8.636 8.636 2.667 16 2.667S29.333 8.636 29.333 16 23.364 29.333 16 29.333zm7.28-9.893c-.4-.2-2.363-1.165-2.728-1.299-.365-.133-.632-.2-.9.2s-1.032 1.299-1.265 1.565c-.233.267-.465.3-.865.1-.4-.2-1.688-.623-3.215-1.984-1.188-1.06-1.99-2.368-2.223-2.768-.233-.4-.025-.616.175-.815.18-.179.4-.465.6-.698.2-.233.267-.4.4-.665.133-.267.067-.5-.033-.698-.1-.2-.9-2.167-1.232-2.967-.325-.78-.655-.675-.9-.688-.233-.012-.5-.015-.767-.015s-.7.1-1.065.5c-.365.4-1.4 1.366-1.4 3.332s1.433 3.865 1.633 4.132c.2.267 2.82 4.3 6.832 6.032.954.412 1.699.658 2.279.843.957.305 1.829.262 2.517.159.768-.115 2.363-.967 2.696-1.9.333-.933.333-1.733.233-1.9-.1-.167-.365-.267-.765-.467z"/></svg>
+</a>
+ 
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose">✕</button>
+  <img id="lbImg" src="" alt="Gallery"/>
+</div>
+ 
+<!-- MODAL (Privacy / Terms / FAQ) -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose">✕</button>
+    <h3 id="modalTitle"></h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+ 
+<script src="script.js"></script>
+</body>
+</html>
